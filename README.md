@@ -3,7 +3,7 @@
 [![Build status](https://github.com/buildsec/frsca/workflows/CI/badge.svg)](https://github.com/buildsec/frsca/actions)
 ![All Examples](https://github.com/buildsec/frsca/actions/workflows/all-examples.yaml/badge.svg)
 [![OpenSSF
--Scorecard](https://api.securityscorecards.dev/projects/github.com/buildsec/frsca/badge)](https://api.securityscorecards.dev/projects/github.com/buildsec/frsca)
+-Scorecard](https://api.scorecard.dev/projects/github.com/buildsec/frsca/badge)](https://scorecard.dev/viewer/?uri=github.com/buildsec/frsca)
 
 <p align="center">
 <img src="https://buildsec.github.io/frsca/img/frsca_mascot-color.png"
